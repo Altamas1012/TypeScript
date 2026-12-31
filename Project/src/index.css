@@ -1,0 +1,8 @@
+.btn{
+  background-color: blue;
+  border-radius: 10px;
+ 
+}
+.btn:hover{
+  background-color:  green;
+}
